@@ -12,6 +12,7 @@
     --text-muted: #475569;
     --accent: #0018e8;
     --accent-hover: #0011a8;
+    --accent-green: #16a34a;
     --border-color: #dbe2ea;
 }
 
@@ -134,7 +135,7 @@ body {
     flex: 1 1 40%;
 }
 
-/* Заголовки та псевдоелементи (::first-letter, ::first-line, ::before) */
+/* Заголовки та псевдоелементи (::first-letter, ::first-line, ::marker) */
 .eyebrow {
     margin: 0 0 8px;
     font-size: 12px;
@@ -170,7 +171,7 @@ body {
 .lead::first-letter {
     font-size: 24px;
     font-weight: bold;
-    color: #16a34a;
+    color: var(--accent-green);
 }
 
 .lead::first-line {
