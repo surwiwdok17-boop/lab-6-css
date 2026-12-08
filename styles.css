@@ -1,0 +1,395 @@
+/* 1. Універсальний селектор та базові налаштування */
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-page: #eef2f7;
+    --bg-surface: #ffffff;
+    --bg-soft: #fafbfd;
+    --text-main: #1f2937;
+    --text-heading: #0f172a;
+    --text-muted: #475569;
+    --accent: #0018e8;
+    --accent-hover: #0011a8;
+    --border-color: #dbe2ea;
+}
+
+/* Селектор тегу body */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--text-main);
+    background-color: var(--bg-page);
+}
+
+/* 2. Селектори ідентифікаторів (#header, #footer) */
+#header {
+    background-color: var(--bg-surface);
+    border-bottom: 1px solid var(--border-color);
+    padding: 12px 20px;
+}
+
+.header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    font-size: 18px;
+    color: var(--text-heading);
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+}
+
+/* 3. Навігація та псевдокласи (:hover, :focus, :active) */
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    color: var(--text-heading);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+    background-color: #e2e8f0;
+    color: var(--accent);
+}
+
+.nav-link:focus {
+    outline: 2px solid #93c5fd;
+    outline-offset: 2px;
+}
+
+.nav-link:active {
+    background-color: #cbd5e1;
+}
+
+/* Іконки соцмереж */
+.socials {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.social-link img {
+    display: block;
+    border-radius: 6px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.social-link:hover img {
+    transform: translateY(-2px);
+    opacity: 0.85;
+}
+
+/* 4. Основний контейнер та сітка (index.html) */
+.container {
+    max-width: 1200px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.grid {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.card {
+    background-color: var(--bg-surface);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+.col-about {
+    flex: 1 1 30%;
+}
+
+.col-skills {
+    flex: 1 1 30%;
+    text-align: center;
+}
+
+.col-projects {
+    flex: 1 1 40%;
+}
+
+/* Заголовки та псевдоелементи (::first-letter, ::first-line, ::before) */
+.eyebrow {
+    margin: 0 0 8px;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.page-title {
+    margin: 0 0 12px;
+    font-size: 28px;
+    line-height: 1.25;
+    color: var(--text-heading);
+}
+
+.card-title {
+    margin: 0 0 12px;
+    font-size: 22px;
+    line-height: 1.3;
+    color: var(--text-heading);
+}
+
+.section-heading {
+    margin: 18px 0 12px;
+    font-size: 20px;
+    color: var(--text-heading);
+}
+
+.section-heading:first-child {
+    margin-top: 0;
+}
+
+.lead::first-letter {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+.lead::first-line {
+    color: var(--text-heading);
+}
+
+/* Кнопка VIEW RESUME та навігаційні кнопки */
+.btn {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 10px 18px;
+    background-color: var(--accent);
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: var(--accent-hover);
+    transform: translateY(-1px);
+}
+
+.btn:focus {
+    outline: 2px solid #93c5fd;
+    outline-offset: 2px;
+}
+
+.btn:active {
+    background-color: #000b75;
+    transform: translateY(0);
+}
+
+/* 5. Фото, списки та таблиці */
+.avatar-wrap {
+    margin: 0 0 12px;
+}
+
+.avatar {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.skills-list,
+.contact-list,
+.resume-list,
+.projects-list {
+    margin: 12px 0 18px;
+    padding-left: 22px;
+    text-align: left;
+}
+
+.skills-list li,
+.contact-list li,
+.resume-list li,
+.projects-list li {
+    margin-bottom: 8px;
+}
+
+.projects-list li::marker {
+    font-weight: bold;
+    color: var(--accent);
+}
+
+/* Таблиця проєктів на головній сторінці */
+.projects-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--bg-soft);
+}
+
+.projects-table th,
+.projects-table td {
+    border: 1px solid #cbd5e1;
+    padding: 8px 10px;
+    vertical-align: middle;
+}
+
+.projects-table tr:hover {
+    background-color: #f1f5f9;
+}
+
+.thumb-cell {
+    width: 112px;
+    text-align: center;
+}
+
+.project-img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 4px;
+}
+
+.project-meta {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+/* Адаптивна таблиця послуг (services.html) */
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 14px 0 18px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--bg-soft);
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid #cbd5e1;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+.data-table th {
+    background-color: #eff6ff;
+    color: #1e3a8a;
+}
+
+.data-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* 6. Мультимедіа (media.html) */
+.media-wrap {
+    margin: 12px 0 20px;
+}
+
+.media-video {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    border-radius: 8px;
+    background-color: var(--text-heading);
+}
+
+.media-audio {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+}
+
+/* 7. Футер */
+#footer {
+    background-color: var(--bg-surface);
+    border-top: 1px solid var(--border-color);
+    padding: 14px 20px;
+    margin-top: 24px;
+}
+
+.footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.footer-link {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+
+/* 8. Медіа-запити для адаптивного дизайну (5 балів) */
+@media (max-width: 960px) {
+    .grid {
+        flex-wrap: wrap;
+    }
+
+    .col-about,
+    .col-skills {
+        flex: 1 1 45%;
+    }
+
+    .col-projects {
+        flex: 1 1 100%;
+    }
+}
+
+@media (max-width: 640px) {
+    .header-inner,
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .grid {
+        flex-direction: column;
+    }
+
+    .col-about,
+    .col-skills,
+    .col-projects {
+        width: 100%;
+        flex: 1 1 100%;
+    }
+
+    .page-title {
+        font-size: 24px;
+    }
+
+    .thumb-cell {
+        width: 88px;
+    }
+}

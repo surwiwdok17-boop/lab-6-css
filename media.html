@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media — A.H. | WEB DEV</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="header-inner">
+            <div class="brand">
+                <strong>A.H. | WEB DEV</strong>
+            </div>
+
+            <nav class="nav" aria-label="Головна навігація">
+                <a href="index.html" class="nav-link">About Me</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="contact.html" class="nav-link">Contact.</a>
+                <a href="media.html" class="nav-link"><strong>Media</strong></a>
+            </nav>
+
+            <div class="header-right">
+                <a href="resume.html" class="nav-link">Resume</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h1 class="page-title">Мультимедіа HTML5</h1>
+            <p class="lead">Демонстрація вбудовування відео та аудіо засобами <strong>HTML5</strong> та оформлення за допомогою <em>CSS</em>.</p>
+
+            <h2 class="section-heading">Відеоплеєр (&lt;video&gt;)</h2>
+            <p class="media-wrap">
+                <video class="media-video" controls preload="metadata">
+                    <source src="media/video.mp4" type="video/mp4">
+                    Ваш браузер не підтримує відтворення відео HTML5.
+                </video>
+            </p>
+
+            <h2 class="section-heading">Аудіоплеєр (&lt;audio&gt;)</h2>
+            <p class="media-wrap">
+                <audio class="media-audio" controls preload="metadata">
+                    <source src="media/audio.mp3" type="audio/mpeg">
+                    Ваш браузер не підтримує відтворення аудіо HTML5.
+                </audio>
+            </p>
+
+            <p><a href="index.html" class="btn">&larr; Повернутися на головну</a></p>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="footer-inner">
+            <div>
+                &copy; 2026 Portfolio Project. All rights reserved.
+            </div>
+            <div>
+                Email: <a href="mailto:developer@example.com" class="footer-link">developer@example.com</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
