@@ -170,7 +170,7 @@ body {
 .lead::first-letter {
     font-size: 24px;
     font-weight: bold;
-    color: var(--accent);
+    color: #16a34a;
 }
 
 .lead::first-line {
